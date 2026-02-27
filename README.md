@@ -7,8 +7,8 @@
 ---
 
 ## 🚀 About Me  
-- 🔹 Passionate about **systems programming, backend engineering, and AI**  
-- 🔹 Experienced with **Python, C++, Java, JavaScript**  
+- 🔹 Passionate about **systems programming, software engineering, and AI**  
+- 🔹 Experienced with **Python, JavaScript, Typescript**  
 - 🔹 Built projects from **assemblers (Corewar, Tar)** to **production-ready AI apps** with thousands of users  
 - 🔹 Interested in **fintech systems, low-latency infrastructure, and AI applications**  
 
