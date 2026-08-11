@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Almubdi Mutaikhan  
 
-🎓 3rd-year CS student @ Nazarbayev University  
-💻 Aspiring Software Engineer | Systems, AI, and Fintech  
+🎓 Senior CS student @ Nazarbayev University  
+💻 AI Engineer | Systems, AI, and Fintech  
 🌍 Internship experience at **Yandex — Fintech Division** and **ISSAI (AI Research Institute, NU)**  
 
 ---
